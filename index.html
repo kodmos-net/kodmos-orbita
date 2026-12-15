@@ -1,69 +1,92 @@
 <!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ORBITA: фото и видео от Kodmos</title><meta name="description" content="Пример работы Kodmos: фотосессия, рекламный ролик, Reels, баннеры и наружная реклама для часов ORBITA.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23E8622C'/%3E%3C/svg%3E">
+<title>Orbita: фото и видео часов от Kodmos</title><meta name="description" content="Пример работы Kodmos: студийные фото, кадры на руке и ролик с разбором часов, сделанные без съёмки.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23C9CCD2' stroke-width='3'/%3E%3Cpath d='M16 8v8l5 3' stroke='%23C9CCD2' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
-:root{--bg:#0C0D10;--ink:#F2F2F0;--mute:#8D919A;--acc:#E8622C;--card:#16181D;--line:#22252C}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 'Avenir Next','Helvetica Neue',Arial,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.top{position:absolute;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:18px 28px;color:#fff;font:600 13px/1 'Avenir Next','Helvetica Neue',Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;mix-blend-mode:difference}
-.top a{text-decoration:none;opacity:.85}
-.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;background:#000;color:#fff}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:kb 18s ease-out both}
-@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
-@media(max-width:640px){.hero img{animation:none}}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0) 30%,rgba(0,0,0,0) 55%,rgba(0,0,0,.75))}
-.hc{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 28px 48px;max-width:1240px;margin:0 auto}
-.hc .k{font:600 12px/1 'Avenir Next','Helvetica Neue',Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
-.hc h1{margin:14px 0 10px;font:400 clamp(64px,11vw,160px)/1 Didot,'Bodoni 72',Georgia,serif;letter-spacing:.18em}
-.hc p{margin:0;max-width:560px;font-size:18px;opacity:.9}
-.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
-.intro{padding:72px 0 28px;display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:end}
-.intro h2{margin:0;font:600 clamp(28px,3.4vw,44px)/1.15 'Avenir Next','Helvetica Neue',Arial,sans-serif;letter-spacing:-.02em}
-.intro p{margin:0;color:var(--mute);font-size:17px}
-.tabs{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
-.tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-top:14px;padding-bottom:14px}.tabs .wrap::-webkit-scrollbar{display:none}
-.tabs button{flex:none;border:0;background:none;color:var(--mute);font:600 15px/1 'Avenir Next','Helvetica Neue',Arial,sans-serif;padding:12px 18px;border-radius:999px;cursor:pointer;transition:.2s}
-.tabs button:hover{color:var(--ink)}.tabs button.on{background:var(--ink);color:var(--bg)}
-.pane{padding:36px 0 90px}.pane[hidden]{display:none}
-.pl{margin:0 0 26px;color:var(--mute);max-width:720px;font-size:17px}
-.g{display:grid;gap:14px}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}.g1{grid-template-columns:1fr}.gb{grid-template-columns:2fr 1fr 1fr;align-items:start}
-.gb .gi:first-child{grid-column:1/-1}
-.gi{margin:0;position:relative;overflow:hidden;border-radius:14px;background:var(--card);cursor:zoom-in}
-.gi img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
-.gi:hover img{transform:scale(1.03)}
-.gi figcaption{position:absolute;left:12px;bottom:12px;font:600 12px/1 'Avenir Next','Helvetica Neue',Arial,sans-serif;letter-spacing:.04em;color:#fff;background:rgba(0,0,0,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:7px 10px;border-radius:999px}
-.adv video{width:100%;border-radius:14px;display:block;background:#000;aspect-ratio:16/9}
-.rl{display:flex;gap:28px;justify-content:center;flex-wrap:wrap}
-.ph{width:min(330px,80vw);text-align:center}
-.ph video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:34px;border:8px solid #111;background:#000;display:block;box-shadow:0 30px 70px -30px rgba(0,0,0,.6)}
-.ph span{display:block;margin-top:14px;color:var(--mute);font-size:15px}
-.cta{padding:90px 0 70px;border-top:1px solid var(--line);text-align:center}
-.cta h2{margin:0 0 14px;font:600 clamp(28px,3.4vw,44px)/1.15 'Avenir Next','Helvetica Neue',Arial,sans-serif}.cta p{margin:0 auto 28px;color:var(--mute);max-width:600px;font-size:17px}
-.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font:700 16px/1 'Avenir Next','Helvetica Neue',Arial,sans-serif;padding:18px 30px;border-radius:999px}
-.foot{padding:26px 0 40px;text-align:center;color:var(--mute);font-size:13px}
-.kdm{color:inherit;text-decoration:none;opacity:.8}.kdm b{font-weight:800}
-.lb{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.92);display:flex;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
+:root{--bg:#0E1016;--ink:#ECEDEF;--mute:#8E939C;--line:#1F232C;--card:#151821;--acc:#C9CCD2}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;overflow-x:clip}body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 'Avenir Next','Helvetica Neue',Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}img,video{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 32px;max-width:1200px;margin:0 auto;font-size:15px}
+.top a{text-decoration:none;color:var(--mute)}.top a:hover{color:var(--ink)}
+.logo{font:500 22px/1 Didot,'Bodoni 72',Georgia,serif;letter-spacing:.02em}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center;min-height:min(calc(100svh - 70px),820px);padding:24px 32px 40px}
+.hero h1{margin:0 0 18px;font:400 clamp(44px,5.4vw,78px)/1.04 Didot,'Bodoni 72',Georgia,serif;letter-spacing:-.01em}
+.hero p{margin:0 0 30px;color:var(--mute);max-width:440px;font-size:19px}
+.hero .v{border-radius:18px;overflow:hidden;background:var(--card);aspect-ratio:640/768;max-height:calc(100svh - 120px);justify-self:center;width:100%}
+.hero .v video{width:100%;height:100%;object-fit:cover}
+.btn{display:inline-block;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:16px;padding:16px 26px;border-radius:999px;transition:background-color .2s}
+.btn:hover{background:#fff}
+section{padding:96px 0}
+h2{margin:0 0 14px;font:400 clamp(32px,3.6vw,50px)/1.1 Didot,'Bodoni 72',Georgia,serif}
+.lead{margin:0;color:var(--mute);max-width:520px}
+.expl{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:center;border-top:1px solid var(--line)}
+.expl .v{border-radius:18px;overflow:hidden;background:var(--card);aspect-ratio:640/800}
+.expl .v video{width:100%;height:100%;object-fit:cover}
+.parts{margin:26px 0 0;padding:0;list-style:none;color:var(--mute);font-size:15px;columns:2;column-gap:28px}
+.parts li{padding:7px 0;border-bottom:1px solid var(--line);break-inside:avoid}
+.shots{border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;margin-top:40px}
+.grid figure{margin:0;border-radius:14px;overflow:hidden;background:var(--card);cursor:zoom-in}
+.grid img{width:100%;height:100%;object-fit:cover}
+.c4{grid-column:span 4}.c8{grid-column:span 8}.c6{grid-column:span 6}
+.ar45{aspect-ratio:4/5}.wide{aspect-ratio:auto}
+.ad{border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:56px;align-items:center}
+.ad .v{border-radius:18px;overflow:hidden;background:#000;aspect-ratio:640/800;max-width:460px;justify-self:end;width:100%}
+.ad video{width:100%;height:100%;object-fit:cover}
+.cta{border-top:1px solid var(--line);text-align:center}
+.cta p{margin:0 auto 30px;color:var(--mute);max-width:520px}
+.foot{padding:28px 0 44px;text-align:center;color:var(--mute);font-size:14px;line-height:1.8}
+.kdm{color:inherit;text-decoration:none}.kdm b{font-weight:800}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(8,9,12,.94);display:flex;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
 .lb[hidden]{display:none}.lb img{max-width:100%;max-height:100%;border-radius:8px}
-@media(max-width:900px){.intro{grid-template-columns:1fr;gap:16px;padding-top:48px}.g3{grid-template-columns:1fr 1fr}.g2{grid-template-columns:1fr}.gb{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){.wrap,.hc{padding-left:18px;padding-right:18px}.top{padding:14px 18px}.hc p{font-size:16px}.g3{grid-template-columns:1fr 1fr;gap:8px}.g{gap:8px}.gi figcaption{display:none}.tabs button{padding:10px 14px;font-size:14px}}
+@media(max-width:900px){
+ .hero,.expl,.ad{grid-template-columns:1fr;gap:32px}
+ .hero{min-height:0;padding-top:8px}.hero .v{max-height:none;max-width:520px}
+ .ad .v{justify-self:center}.ad .t{order:-1}
+ section{padding:64px 0}
+ .c4,.c8,.c6{grid-column:span 6}
+}
+@media(max-width:640px){
+ .wrap,.top{padding-left:18px;padding-right:18px}
+ .hero h1{font-size:44px}.hero p{font-size:17px}
+ .grid{gap:8px}.c4,.c6{grid-column:span 6}.c8{grid-column:span 12}
+ .parts{columns:1}
+}
 </style><script defer src="https://kodmos.net/k.js"></script></head><body>
-<div class="top"><a href="https://kodmos.net/#sites">Kodmos</a><span>ORBITA</span></div>
-<header class="hero"><picture><source media="(max-width:700px)" srcset="m/hero-m.webp"><img src="m/hero.webp" alt="ORBITA" fetchpriority="high"></picture>
-<div class="hc"><div class="k">Автоматические часы</div><h1>ORBITA</h1><p>Фото, ролики и реклама для часов, которых не существует. Всё сделано по одному описанию товара.</p></div></header>
-<div class="wrap intro"><h2>Часы разбираются на детали, хотя их никто не разбирал</h2><p>Заказчику не нужно вскрывать корпус и звать фотографа. По фото товара делаем студийную съёмку, кадры из жизни, разлёт на детали, ролики и макеты рекламы.</p></div>
-<nav class="tabs" role="tablist"><div class="wrap"><button role="tab" data-t="shoot" class=on>Фотосессия</button><button role="tab" data-t="life">В жизни</button><button role="tab" data-t="ad">Ролик</button><button role="tab" data-t="reels">Reels</button><button role="tab" data-t="ban">Баннеры</button><button role="tab" data-t="out">Наружка</button></div></nav>
-<main class="wrap"><section class="pane" id="p-shoot"><p class="pl">Студийная съёмка: общий план, профиль, макро циферблата, задняя крышка с механизмом.</p><div class="g g3"><figure class="gi" style="aspect-ratio:1254/1254"><img src="m/out_hero_1-s.webp" data-full="m/out_hero_1.webp" alt="Главный кадр" loading="lazy" decoding="async"><figcaption>Главный кадр</figcaption></figure><figure class="gi" style="aspect-ratio:1120/1400"><img src="m/shoot_1-s.webp" data-full="m/shoot_1.webp" alt="Пэкшот" loading="lazy" decoding="async"><figcaption>Пэкшот</figcaption></figure><figure class="gi" style="aspect-ratio:1120/1400"><img src="m/shoot_2-s.webp" data-full="m/shoot_2.webp" alt="Профиль" loading="lazy" decoding="async"><figcaption>Профиль</figcaption></figure><figure class="gi" style="aspect-ratio:1120/1400"><img src="m/shoot_3-s.webp" data-full="m/shoot_3.webp" alt="Макро" loading="lazy" decoding="async"><figcaption>Макро</figcaption></figure><figure class="gi" style="aspect-ratio:1120/1400"><img src="m/shoot_4-s.webp" data-full="m/shoot_4.webp" alt="Механизм" loading="lazy" decoding="async"><figcaption>Механизм</figcaption></figure><figure class="gi" style="aspect-ratio:1120/1400"><img src="m/shoot_5-s.webp" data-full="m/shoot_5.webp" alt="Цветной фон" loading="lazy" decoding="async"><figcaption>Цветной фон</figcaption></figure></div></section><section class="pane" id="p-life" hidden><p class="pl">Часы на руке и рядом с человеком: то, чего не хватает в каталоге.</p><div class="g g2"><figure class="gi" style="aspect-ratio:1536/1024"><img src="m/life_1-s.webp" data-full="m/life_1.webp" alt="Встреча" loading="lazy" decoding="async"><figcaption>Встреча</figcaption></figure><figure class="gi" style="aspect-ratio:1536/1024"><img src="m/life_4-s.webp" data-full="m/life_4.webp" alt="За рулём" loading="lazy" decoding="async"><figcaption>За рулём</figcaption></figure><figure class="gi" style="aspect-ratio:1536/1024"><img src="m/life_2-s.webp" data-full="m/life_2.webp" alt="На столе" loading="lazy" decoding="async"><figcaption>На столе</figcaption></figure><figure class="gi" style="aspect-ratio:1536/1024"><img src="m/life_3-s.webp" data-full="m/life_3.webp" alt="Подарок" loading="lazy" decoding="async"><figcaption>Подарок</figcaption></figure></div></section><section class="pane" id="p-ad" hidden><p class="pl">Рекламный ролик 16:9 для сайта и YouTube: часы раскрываются на детали и собираются обратно.</p><div class="adv"><video src="m/ad.mp4" poster="m/ad.webp" controls playsinline preload="none"></video></div></section><section class="pane" id="p-reels" hidden><p class="pl">Вертикальные ролики для Reels и сторис.</p><div class="rl"><div class="ph"><video src="m/reel0.mp4" poster="m/reel0.webp" muted loop playsinline preload="none" data-auto></video><span>Что внутри</span></div><div class="ph"><video src="m/reel1.mp4" poster="m/reel1.webp" muted loop playsinline preload="none" data-auto></video><span>На руке</span></div></div></section><section class="pane" id="p-ban" hidden><p class="pl">Баннер для сайта, пост и сторис с готовым текстом.</p><div class="g gb"><figure class="gi" style="aspect-ratio:1600/633"><img src="m/ban_1-s.webp" data-full="m/ban_1.webp" alt="Баннер для сайта" loading="lazy" decoding="async"><figcaption>Баннер для сайта</figcaption></figure><figure class="gi" style="aspect-ratio:1080/1080"><img src="m/ban_2-s.webp" data-full="m/ban_2.webp" alt="Пост" loading="lazy" decoding="async"><figcaption>Пост</figcaption></figure><figure class="gi" style="aspect-ratio:1080/1920"><img src="m/ban_3-s.webp" data-full="m/ban_3.webp" alt="Сторис" loading="lazy" decoding="async"><figcaption>Сторис</figcaption></figure></div></section><section class="pane" id="p-out" hidden><p class="pl">Как реклама будет выглядеть на улице: билборд, метро, витрина.</p><div class="g g1"><figure class="gi" style="aspect-ratio:1536/1024"><img src="m/out_1-s.webp" data-full="m/out_1.webp" alt="Билборд" loading="lazy" decoding="async"><figcaption>Билборд</figcaption></figure><figure class="gi" style="aspect-ratio:1536/1024"><img src="m/out_2-s.webp" data-full="m/out_2.webp" alt="Метро" loading="lazy" decoding="async"><figcaption>Метро</figcaption></figure><figure class="gi" style="aspect-ratio:1536/1024"><img src="m/out_3-s.webp" data-full="m/out_3.webp" alt="Витрина" loading="lazy" decoding="async"><figcaption>Витрина</figcaption></figure></div></section></main>
-<section class="cta"><div class="wrap"><h2>Хотите так же для своего товара?</h2><p>Пришлите фото товара с телефона. Сделаем фотосессию, ролики, баннеры и рекламу для улицы.</p><a class="btn" href="https://kodmos.net/#contact">Обсудить проект</a></div></section>
-<div class="foot">Бренд ORBITA вымышленный, все фото и ролики сделаны нейросетями и монтажом.<br><br><a class="kdm" href="https://kodmos.net/" target="_blank" rel="noopener">Сайт сделан в <b>kodmos</b></a></div>
+<div class="top"><span class="logo">Orbita</span><a href="https://kodmos.net/#sites">Kodmos</a></div>
+<header class="wrap hero">
+ <div><h1>Часы, которых никто не снимал</h1><p>Фото и видео для вымышленной модели Orbita. Студии, фотографа и самих часов не было.</p><a class="btn" href="https://kodmos.net/#contact">Хочу так для своего товара</a></div>
+ <div class="v"><video src="m/orbit.mp4" poster="m/orbit.jpg" autoplay muted loop playsinline aria-label="Часы Orbita, облёт камерой"></video></div>
+</header>
+<main>
+<section class="wrap expl">
+ <div class="v"><video src="m/expl.mp4" poster="m/expl.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Часы разбираются на детали и собираются обратно"></video></div>
+ <div><h2>Разобрали и собрали обратно</h2><p class="lead">Корпус никто не вскрывал. Детали разлетаются по одной оси и встают на место.</p>
+ <ul class="parts"><li>Сапфировое стекло</li><li>Безель</li><li>Секундная стрелка</li><li>Минутная стрелка</li><li>Часовая стрелка</li><li>Циферблат</li><li>Диск даты</li><li>Механизм</li><li>Ротор</li><li>Головка со штоком</li><li>Корпус</li><li>Задняя крышка</li></ul></div>
+</section>
+<section class="wrap shots">
+ <h2>Студия и жизнь</h2><p class="lead">Одни и те же часы на сером фоне, в макро и на руке.</p>
+ <div class="grid">
+  <figure class="c8 wide" style="aspect-ratio:1664/936"><img src="m/c2-s.webp" data-full="m/c2.webp" alt="Макро циферблата с датой и заводной головкой" loading="lazy" decoding="async"></figure>
+  <figure class="c4"><img src="m/b2-s.webp" data-full="m/b2.webp" alt="Часы Orbita сверху на светлом фоне" loading="lazy" decoding="async"></figure>
+  <figure class="c4 ar45"><img src="m/f1-s.webp" data-full="m/f1.webp" alt="Часы на руке у чашки кофе" loading="lazy" decoding="async"></figure>
+  <figure class="c4 ar45"><img src="m/f3-s.webp" data-full="m/f3.webp" alt="Часы под манжетой льняной рубашки" loading="lazy" decoding="async"></figure>
+  <figure class="c4 ar45"><img src="m/f4-s.webp" data-full="m/f4.webp" alt="Часы на руке над тетрадью" loading="lazy" decoding="async"></figure>
+  <figure class="c6 ar45"><img src="m/a2-s.webp" data-full="m/a2.webp" alt="Часы Orbita на тёмном фоне" loading="lazy" decoding="async"></figure>
+  <figure class="c6 ar45"><img src="m/e2-s.webp" data-full="m/e2.webp" alt="Часы Orbita в разлёте на детали" loading="lazy" decoding="async"></figure>
+ </div>
+</section>
+<section class="wrap ad">
+ <div class="t"><h2>Ролик на 20 секунд</h2><p class="lead">Макро, облёт, разбор, сборка и пара кадров на руке. Вертикальный, подходит для Reels и сторис.</p></div>
+ <div class="v"><video src="m/ad.mp4" poster="m/ad.jpg" controls playsinline preload="none" aria-label="Рекламный ролик Orbita"></video></div>
+</section>
+<section class="wrap cta"><h2>Пришлите фото своего товара</h2><p>Хватит снимка с телефона. Сделаем студийные кадры, фото в жизни и ролик с движением.</p><a class="btn" href="https://kodmos.net/#contact">Обсудить</a></section>
+</main>
+<div class="foot">Бренд Orbita вымышленный. Фото и ролики сделаны нейросетями, без съёмки.<br><a class="kdm" href="https://kodmos.net/" target="_blank" rel="noopener">Сайт сделан в <b>kodmos</b></a></div>
 <div class="lb" id="lb" hidden><img alt=""></div>
 <script>
-const bs=[...document.querySelectorAll('.tabs button')];
-function show(k,scroll){bs.forEach(b=>b.classList.toggle('on',b.dataset.t===k));document.querySelectorAll('.pane').forEach(p=>p.hidden=p.id!=='p-'+k);
- document.querySelectorAll('.pane video').forEach(v=>{if(v.closest('.pane').hidden)v.pause()});
- document.querySelectorAll('#p-'+k+' video[data-auto]').forEach(v=>{v.play().catch(()=>{})});
- if(scroll){const n=document.querySelector('.tabs');if(n.getBoundingClientRect().top>2)scrollTo({top:n.offsetTop,behavior:'smooth'})}}
-bs.forEach(b=>b.onclick=()=>show(b.dataset.t,true));
 const lb=document.getElementById('lb'),li=lb.querySelector('img');
-document.querySelectorAll('.gi').forEach(f=>f.onclick=()=>{li.src=f.querySelector('img').dataset.full;lb.hidden=false});
-lb.onclick=()=>{lb.hidden=true;li.src=''};addEventListener('keydown',e=>{if(e.key==='Escape')lb.click()});
+document.querySelectorAll('.grid figure').forEach(f=>f.onclick=()=>{li.src=f.querySelector('img').dataset.full;li.alt=f.querySelector('img').alt;lb.hidden=false});
+lb.onclick=()=>{lb.hidden=true;li.src=''};addEventListener('keydown',e=>{if(e.key==='Escape'&&!lb.hidden)lb.click()});
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('video[autoplay]').forEach(v=>{v.removeAttribute('autoplay');v.pause()});
 </script></body></html>
